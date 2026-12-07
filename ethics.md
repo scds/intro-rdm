@@ -1,8 +1,8 @@
 ---
 layout: default
-title: <b>17</b> - Data Management for Ethics
+title: <b>13</b> - Data Management for Ethics
 
-nav_order: 18
+nav_order: 14
 ---
 
 # Data Management for Ethics
